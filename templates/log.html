@@ -8,9 +8,12 @@
 <body>
     <h2>Login</h2>
     <form method="post">
-        <input type="text">
-        <input type="password">
+        <input type="text" name="user">
+        <input type="password" name="pass">
         <input type="submit">
     </form>
+    <p> {{ .User }} {{ .Pass }}</p>
+    <form action="/"><button>Home</button></form>
+    <form action="/register"><button>register</button></form>
 </body>
 </html>
