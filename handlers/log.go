@@ -3,6 +3,7 @@ package handlers
 import (
 	"html/template"
 	"net/http"
+	_ "github.com/lib/pq"
 )
 
 type LD struct {

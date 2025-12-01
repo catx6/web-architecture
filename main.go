@@ -2,11 +2,13 @@ package main
 
 import (
 	"fmt"
+	"g/database"
 	"g/handlers"
 	"net/http"
 )
 
 func main() {
+	database.InitDB()
 	fs := http.FileServer(http.Dir("static"))
 	http.Handle("/static/", http.StripPrefix("/static/", fs))
 	
